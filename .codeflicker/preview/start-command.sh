@@ -1,0 +1,1 @@
+source ~/.nvm/nvm.sh && nvm use 24 && cd /Users/zhangxing/Documents/openclaw && pnpm ui:dev
